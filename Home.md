@@ -1,1 +1,1 @@
-Welcome to the weibo_android_sdk wiki!
+Welcome to the weibo_android_sdk wiki.
